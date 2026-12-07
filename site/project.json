@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/18CSE310J-QC",
+  "branch": "main",
+  "title": "Quantum Computing (18CSE310J)",
+  "description": "Pure-Python quantum state-vector simulator for the 18CSE310J course: gates, measurement and a Bell state demo.",
+  "accent": "#087f5b",
+  "app": null
+}
